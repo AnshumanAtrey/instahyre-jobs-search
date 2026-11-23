@@ -36,6 +36,7 @@ Source: https://github.com/AnshumanAtrey/instahyre-jobs-search
 - Remote or office (workType): remote (Work From Home) or onsite (a city).
 - Posted in the last (postedWithin): 24 hours, 3 days, 7 days, 30 days (the default), any time, or your own period.
 - Number of jobs (maxJobs): 100 by default, 0 for every match.
+- Only new jobs (onlyNewJobs): on, a run again returns only jobs no earlier run of it delivered, so a schedule never pays for a job twice.
 - Full details (includeDetails): adds the description and the company's industry, website, LinkedIn, tech stack, benefits and Glassdoor ratings.
 - Leave out words (excludeTerms): drops jobs whose title has these words.
 - Job type (employmentType): full-time or intern.

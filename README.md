@@ -93,6 +93,7 @@ Nothing is required. Type a skill or a job title and press Start, or press Start
 | Remote or office (`workType`) | remote for Instahyre's Work From Home jobs, onsite for jobs in a city |
 | Posted in the last (`postedWithin`) | 24 hours, 3 days, 7 days, 30 days (the default), any time, or your own period such as 2 weeks |
 | Number of jobs (`maxJobs`) | How many, newest first: 100 by default, 0 for every match |
+| Only new jobs (`onlyNewJobs`) | On: a run again returns only jobs no earlier run of it delivered, so a schedule never gets or pays for a job twice. Off by default |
 | Full details (`includeDetails`) | Adds the description as text and HTML and the company's industry, website, LinkedIn, tech stack, benefits and Glassdoor ratings |
 | Leave out words (`excludeTerms`) | Drops jobs whose title has these words, such as senior or intern |
 | Job type (`employmentType`) | full-time or intern: the only two kinds Instahyre lists |
