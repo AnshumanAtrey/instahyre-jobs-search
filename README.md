@@ -3,6 +3,7 @@
 [![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/instahyre-jobs-search) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Instahyre%20Jobs&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Finstahyre-jobs-search) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
 
 This repo is the public home of the [Instahyre Jobs Scraper & API - Last 24 Hours, India Tech Jobs](https://apify.com/anshumanatrey/instahyre-jobs-search) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/instahyre-jobs-search` (asks for your Apify API token).
 
 Instahyre jobs scraper and API: search India tech jobs on instahyre.com by skill, city and experience, newest first, and get each job's title, company, city, experience range in years, skills, job category, posting date and link, with the company's headcount band, founding year and tagline on every row. Turn on full details for the description and the company's industry, website, LinkedIn, tech stack, benefits and Glassdoor ratings.
 
