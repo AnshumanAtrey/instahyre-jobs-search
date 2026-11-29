@@ -1,0 +1,14 @@
+{
+  "name": "instahyre-jobs-search",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "instahyre-jobs-search",
+      "source": "./",
+      "description": "Scrape Instahyre jobs by skill, city and experience, newest first: posting date, experience range, skills, headcount and stipend. No login or API key."
+    }
+  ]
+}
